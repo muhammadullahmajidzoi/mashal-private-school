@@ -1,10 +1,6 @@
 MASHAL PRIVATE HIGH SCHOOL WEBSITE
 ==================================
 
-How to preview:
-1. Extract this ZIP file.
-2. Open the folder.
-3. Double-click index.html in a modern browser (Chrome, Edge, Firefox, Safari).
 
 Included:
 - Three language interface: English, Pashto, Dari.
